@@ -1,4 +1,4 @@
-"""Ratio functions for the week 2 notebooks. Taught in notebook 2.
+"""Ratio functions for the Day 2 notebooks. Taught in notebook 2.
 
 Conventions: yields, margins and returns are decimals (0.04, not 4). Money amounts passed to
 one function must all be in the same currency; the functions cannot check that, so convert

@@ -1,14 +1,15 @@
-"""Check every number the week 2 notebooks quote against the data files and the four modules.
+"""Check every number the Day 2 notebooks quote against the data files and the four modules.
 
 For maintainers; students do not need to run this.
 
 Run from the repository root:   python3 tools/check_expected_values.py
 
 Each check compares a value computed from `data/` through `market_data.py`, `ratios.py` and
-`dcf.py` with the value written in the notebooks (the reference values agreed when the week was designed,
-and a few figures from the notebook exercises). The script prints one line per failed check
-and ends with an AssertionError if any check fails. If the snapshot in `data/` is rebuilt, the
-real-market numbers change: recompute them and update the notebooks and this script together.
+`dcf.py` with the value written in the notebooks (the reference values agreed when the notebooks
+were designed, and a few figures from the notebook exercises). The script prints one line per
+failed check and ends with an AssertionError if any check fails. If the snapshot in `data/` is
+rebuilt, the real-market numbers change: recompute them and update the notebooks and this script
+together.
 """
 
 import os

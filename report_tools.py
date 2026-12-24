@@ -1,4 +1,4 @@
-"""PDF and chart helpers for the week 2 report. Taught in notebooks 5 (optional) and 6.
+"""PDF and chart helpers for the Day 2 report. Taught in notebooks 5 (extension) and 6.
 
 The package is `fpdf2`, imported as `fpdf`. The basics (creating a document, `cell`,
 `multi_cell`, fonts, images) are in FM_intro's two fpdf2 guides. This module adds a header and
@@ -112,7 +112,7 @@ class ReportPDF(FPDF):
     """An FPDF with two extra functions: a header and a footer printed on every page.
 
     This is a recipe to copy for now. fpdf2 calls the functions named `header` and `footer`
-    itself, at the top and bottom of each page; inside them `self` is the PDF. Week 3 teaches
+    itself, at the top and bottom of each page; inside them `self` is the PDF. Day 3 teaches
     classes properly and returns to this block.
 
     Parameters

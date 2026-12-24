@@ -1,4 +1,4 @@
-"""Loaders for the week 2 data: prices, dividends, exchange rate, statements and tables.
+"""Loaders for the Day 2 data: prices, dividends, exchange rate, statements and tables.
 
 Taught in notebook 1 (prices, `rebase`), notebook 2 (dividends, exchange rate, statements,
 company information) and notebook 4 (price targets, `fetch_table`, the constituents table).
@@ -93,7 +93,7 @@ def _live_prices(tickers, start, end, adjusted):
 
 
 def load_prices(tickers=None, start=None, end=None, adjusted=False, live=False):
-    """Week 2 loader: closing prices from the committed snapshot, missing values left as they are.
+    """Day 2 loader: closing prices from the committed snapshot, missing values left as they are.
 
     Parameters
     ----------

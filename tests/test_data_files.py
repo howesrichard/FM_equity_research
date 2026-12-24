@@ -1,6 +1,6 @@
 """The real-market snapshot files are the ones the whole course was checked against.
 
-Weeks 4, 5 and 6 hold their own snapshots of the same shares, retrieved on the same day, and
+Days 4, 5 and 6 hold their own snapshots of the same shares, retrieved on the same day, and
 the numbers quoted in the notebooks were computed from these exact files. If this test fails,
 a file was edited or downloaded again: restore it, or refresh every snapshot of the course
 together and update the notebooks, tools/check_expected_values.py and the checksums below.

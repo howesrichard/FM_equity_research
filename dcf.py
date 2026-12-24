@@ -124,7 +124,7 @@ def project_free_cash_flows(revenue, growth_rates, ebit_margin, tax_rate, da_pct
 def present_value(cash_flows, rate):
     """Present value of end-of-year cash flows at one annual rate, compounded once a year.
 
-    This is the week 2 version. Week 3 discounts continuously with a curve of rates.
+    This is the Day 2 version. Day 3 discounts continuously with a curve of rates.
 
     Parameters
     ----------

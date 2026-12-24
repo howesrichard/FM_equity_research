@@ -1,4 +1,4 @@
-# Data for FM_equity_research (week 2)
+# Data for FM_equity_research (Day 2)
 
 Seventeen data files, described one block each below. The real-market files are a snapshot
 retrieved on 23 December 2026. The files whose names start with `kurrajong_` describe a fictional
@@ -220,5 +220,5 @@ Caveats:           Fictional and illustrative. Not about any real company.
 
 The notebooks run from these files. Live downloads are optional (`USE_LIVE_DATA = True`) and give
 different numbers. Rerunning the build script changes the numbers quoted in the notebooks, so the
-real-market files are refreshed only together with the snapshots of the other weeks, and
+real-market files are refreshed only together with the snapshots of the other days, and
 `tools/check_expected_values.py` and the notebooks are updated at the same time.
