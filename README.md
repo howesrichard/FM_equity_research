@@ -74,7 +74,7 @@ Also in this repository:
 | `data/` | The data files the notebooks read. `data/README.md` describes each one |
 | `output/` | Created by the notebooks for the charts, workbooks and PDFs they write; it is not committed |
 | `tools/`, `tests/` | For maintainers: the scripts that built `data/` and that check the numbers quoted in the notebooks, and tests of the four modules. You do not need to run them |
-| `CONTENT_REVIEW.md`, `REWRITE_BLUEPRINT.md` | For maintainers: the review of the earlier version of this week, and the design document this version was built from. You do not need to read them |
+| `CONTENT_REVIEW.md` | For maintainers: the review of the earlier version of this week. You do not need to read it |
 
 ## Data
 

@@ -5,8 +5,8 @@ For maintainers; students do not need to run this.
 Run from the repository root:   python3 tools/check_expected_values.py
 
 Each check compares a value computed from `data/` through `market_data.py`, `ratios.py` and
-`dcf.py` with the value written in the notebooks (the reference values of the design document
-`REWRITE_BLUEPRINT.md`, section 3.6, and a few figures from the notebook exercises in its section 4). The script prints one line per failed check
+`dcf.py` with the value written in the notebooks (the reference values agreed when the week was designed,
+and a few figures from the notebook exercises). The script prints one line per failed check
 and ends with an AssertionError if any check fails. If the snapshot in `data/` is rebuilt, the
 real-market numbers change: recompute them and update the notebooks and this script together.
 """
@@ -59,7 +59,7 @@ def day(timestamp):
 
 
 def check_real_data():
-    """Section 3.6, first table: the snapshot of 23 December 2026."""
+    """The real-market reference values: the snapshot of 23 December 2026."""
     prices = market_data.load_prices()
     adjusted = market_data.load_prices(adjusted=True)
     aligned = prices.dropna()
@@ -227,7 +227,7 @@ def check_real_data():
     check_close("BHP market capitalisation, A$bn", bhp_market_cap / 1e9, 292.5, 0.05)
     check_close("grossed-up 4% yield", ratios.calculate_grossed_up_yield(0.04), 0.05714, 0.000005)
 
-    # Figures quoted in the notebook 2 exercises (section 4.2)
+    # Figures quoted in the notebook 2 exercises
     check_close("CBA payout ratio %", cba_trailing / 6.49 * 100, 77.8, 0.05)
     net_debt_aud = ratios.usd_to_aud(bhp_balance.loc["Net Debt"].iloc[0], balance_date_rate)
     ebit_aud = ratios.usd_to_aud(bhp_income.loc["EBIT"].iloc[0], average_rate)
@@ -242,7 +242,7 @@ def check_real_data():
 
 
 def check_fictional_company():
-    """Section 3.6, second table: Kurrajong Logistics Limited (fictional)."""
+    """The reference values for Kurrajong Logistics Limited (fictional)."""
     growth_rates = [0.08, 0.07, 0.06, 0.05, 0.04]
     forecast = dcf.project_free_cash_flows(800.0, growth_rates, 0.12, 0.30, 0.04, 0.05, 0.10)
     check_list("revenue", forecast["revenue"].tolist(),
@@ -395,7 +395,7 @@ def check_fictional_company():
     check_equal("target ratings", targets["rating"].tolist(),
                 ["Buy", "Hold", "Buy", "Hold", "Buy", "Buy"])
 
-    # Figures quoted in the notebook 3 exercises (section 4.3)
+    # Figures quoted in the notebook 3 exercises
     with_lease = dcf.dcf_valuation(forecast["fcff"], wacc_value, 0.025, 360.0, 200.0)
     check_close("value per share with a A$60m lease liability", with_lease["value_per_share"],
                 3.33, 0.005)
@@ -407,10 +407,11 @@ def check_fictional_company():
 
 
 def check_workbook():
-    """The cached values in data/kurrajong_dcf.xlsx agree with dcf.py (sections 3.5 and 3.6)."""
+    """The cached values in data/kurrajong_dcf.xlsx agree with dcf.py."""
     path = os.path.join(market_data.DATA_DIR, "kurrajong_dcf.xlsx")
-    check_equal("sheet names", pd.ExcelFile(path).sheet_names,
-                ["Inputs", "DCF", "Valuation", "Sensitivity"])
+    with pd.ExcelFile(path) as workbook:
+        sheet_names = workbook.sheet_names
+    check_equal("sheet names", sheet_names, ["Inputs", "DCF", "Valuation", "Sensitivity"])
     inputs_sheet = pd.read_excel(path, sheet_name="Inputs", header=3, index_col=0)
     dcf_sheet = pd.read_excel(path, sheet_name="DCF", header=3, index_col=0)
     valuation_sheet = pd.read_excel(path, sheet_name="Valuation", header=3, index_col=0)
