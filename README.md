@@ -8,14 +8,23 @@ between pandas and Excel, and turn the results into a two-page PDF report. The P
 the work, not its subject. The day ends with an AI session, in which you specify a task for an
 assistant and check what comes back, and with the briefing for the assessed team task.
 
+## The six days
+
+| Day | Repository | Subject |
+|---|---|---|
+| 1 | [FM_intro](https://github.com/howesrichard/FM_intro) | Python, pandas and Git: the tools for the rest of the course |
+| **2 (today)** | **[FM_equity_research](https://github.com/howesrichard/FM_equity_research)** | **Data and valuation: prices, financial statements, a discounted cash flow model, Excel and a PDF report** |
+| 3 | [FM_yield_curve](https://github.com/howesrichard/FM_yield_curve) | Classes, bank bills and bonds, and a zero curve bootstrapped from market yields |
+| 4 | [FM_momentum](https://github.com/howesrichard/FM_momentum) | Backtesting done properly, with momentum as the case study |
+| 5 | [FM_portfolio_optimisation](https://github.com/howesrichard/FM_portfolio_optimisation) | Building portfolios from data, and what goes wrong |
+| 6 | [FM_options](https://github.com/howesrichard/FM_options) | Pricing options three ways, and an introduction to machine learning |
+
 ## Before the day
 
-Day 2 of 6. Day 1 was [FM_intro](https://github.com/howesrichard/FM_intro) and Day 3 is
-FM_yield_curve.
-
-- **Pre-work**: the FM_intro app, completed before Day 1.
-- **Day 1 (FM_intro)**: functions and writing your own module, files, pandas with NumPy and
-  Matplotlib, web APIs with yfinance, and Git.
+- **Pre-work**: the [FM_intro app](https://howesrichard.github.io/FM_intro/python_basics_app/), completed before
+  Day 1: functions, loops, lists and dictionaries, the terminal and Git.
+- **Day 1 (FM_intro)**: writing your own module, files, pandas with NumPy and Matplotlib, web APIs with
+  yfinance, and working as a team on GitHub.
 - **For the assessed task, not for today's class**: the Git
   [cheat sheet](https://github.com/howesrichard/FM_intro/blob/main/git_via_terminal/git_cheat_sheet.md)
   and the two fpdf2 guides in FM_intro's
@@ -109,8 +118,9 @@ work is done after class.
 
 **Day 2 Lab 1: a bear case for Kurrajong, from inputs to report** (14:19, 38 minutes in pairs, with
 the break in the middle). You lower three assumptions, revalue the company, write the results to
-Excel and rebuild the report. The lab is not in this repository; the instructor distributes it.
-Save it in this repository's top folder, beside the modules, so that its imports work.
+Excel and rebuild the report. The lab is not in this repository; the instructor distributes it. Save
+it in this repository's top folder, beside the modules, so that its imports work. Git ignores it
+there, so your answers are not committed by accident.
 
 ## The AI session
 
@@ -126,18 +136,19 @@ assistant.
 onward you may use them, for example GitHub Copilot or a chat assistant, on two conditions. You must
 understand your code and be able to explain any line of it when asked. And anything you submit must
 say how you used AI: which tool, for what, and how you checked the result. Never paste API keys,
-passwords or other people's personal information into an assistant. Today's AI session, at 15:23, is
-about how to specify a task, check the answer against a value you already know, and what to do when
-the answer is wrong. [AI_USE.md](AI_USE.md) is a short template for practice;
-[task_sheet.ipynb](task_sheet.ipynb), section 10, covers the assessed work.
+passwords or other people's personal information into an assistant.
+
+Today's AI session, at 15:23, is about how to specify a task, check the answer against a value you
+already know, and what to do when the answer is wrong. [AI_USE.md](AI_USE.md) is a short template
+for practice; [task_sheet.ipynb](task_sheet.ipynb), section 10, covers the assessed work.
 
 ## Getting started in a Codespace
 
 1. **Open this repository in a Codespace.** On the repository page click the green **Code**
-   button, choose the **Codespaces** tab, then **Create codespace on main**. It installs the
-   libraries in `requirements.txt` for you while it starts.
-2. **Open the first notebook**, `1_prices_and_returns.ipynb`. When VS Code asks for a kernel, choose
-   **Python 3**.
+   button, choose the **Codespaces** tab, then **Create codespace on main**. It takes a minute
+   or two to start, and it installs the libraries in `requirements.txt` for you.
+2. **Open the first notebook**, `1_prices_and_returns.ipynb`. When VS Code asks for a kernel,
+   choose **Python 3**.
 3. **If an import fails** with `ModuleNotFoundError`, open a terminal
    (menu **Terminal > New Terminal**), run the line below, then restart the kernel.
 
@@ -186,7 +197,8 @@ it is illustrative.
 
 ## Glossary additions
 
-Terms from Day 1 (ticker, library, module, notebook, Codespace) are in the FM_intro README.
+Terms new today. They add to the glossaries of the earlier days. The basics (ticker, library, module,
+notebook, Codespace) are in the FM_intro README.
 
 | Term | Meaning in this course |
 |---|---|
@@ -212,7 +224,7 @@ Terms from Day 1 (ticker, library, module, notebook, Codespace) are in the FM_in
 | **snapshot** | A dated copy of downloaded data, committed in `data/`. |
 | **user agent** | The line a program sends to a website to say what it is. |
 | **Part A**, **Part B** | The in-class part of a notebook; the part for after class, with sections numbered G1, G2 and so on. |
-| **specification** (for an assistant) | A written task that leaves nothing to guess: inputs, outputs, method, edge case, and what not to do. |
+| **specification** | A written description of a task that leaves nothing to guess: what goes in, what comes out, the method, the edge cases and what not to do. |
 
 ## Renamed in the six-day refit
 

@@ -4,10 +4,9 @@ Seventeen data files, described one block each below. The real-market files are 
 retrieved on 23 December 2026. The files whose names start with `kurrajong_` describe a fictional
 company and were written for this course.
 
-**Whether these files may be redistributed with the course is for the course owner to confirm.**
-The Yahoo Finance files and the Wikipedia table come from sources with their own terms of use,
-which are published on those sites. If you use any of this data in your own work, name the source
-and the retrieval date.
+**Terms of use.** The Yahoo Finance files and the Wikipedia table come from sources with their own
+terms of use, which are published on those sites. Check them before you copy or redistribute a file.
+If you use any of this data in your own work, name the source and the retrieval date.
 
 ```text
 ### prices_close.csv
