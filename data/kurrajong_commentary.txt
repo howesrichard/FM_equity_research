@@ -1,0 +1,10 @@
+Kurrajong Logistics Limited (fictional company). Commentary as at 30 June 2026.
+Illustrative text written for teaching. Not about any real company.
+
+Investment view: Buy, with a 12-month price target of A$3.85.
+
+Thesis. Customer contracts covering about two thirds of FY2026 revenue were renewed during the year, which supports our forecast of 8% revenue growth in FY2027, slowing to 4% by FY2031. We assume the EBIT margin holds at 12%, with savings from warehouse automation offset by higher wages. Capital expenditure of 5% of revenue funds two new distribution centres without new equity.
+
+Valuation. Our discounted cash flow model values the shares at A$3.63 today, using a 9.0% WACC and 2.5% terminal growth. Terminal value is 75% of enterprise value, so the result is sensitive to both inputs: the sensitivity table spans A$2.53 to A$5.69 per share.
+
+Key risks. Loss of a major customer, fuel and wage costs rising faster than contract prices, and higher interest rates lifting the discount rate.

@@ -1,0 +1,31 @@
+{
+  "note": "Fictional company. Every number is illustrative and was invented for teaching.",
+  "name": "Kurrajong Logistics Limited",
+  "code": "KJL",
+  "sector": "Industrials",
+  "currency": "AUD",
+  "financial_currency": "AUD",
+  "fiscal_year_end": "2026-06-30",
+  "as_at": "2026-06-30",
+  "share_price": 3.3,
+  "shares_outstanding_m": 200.0,
+  "revenue_fy2026_m": 800.0,
+  "ebit_fy2026_m": 96.0,
+  "net_income_fy2026_m": 54.6,
+  "net_income_fy2027_forecast_m": 59.976,
+  "total_assets_fy2025_m": 1150.0,
+  "total_assets_fy2026_m": 1250.0,
+  "equity_fy2026_m": 620.0,
+  "net_debt_fy2026_m": 300.0,
+  "dividends": [
+    {
+      "date": "2025-09-18",
+      "dividend": 0.08
+    },
+    {
+      "date": "2026-03-19",
+      "dividend": 0.07
+    }
+  ],
+  "expected_dps_next_12m": 0.16
+}
